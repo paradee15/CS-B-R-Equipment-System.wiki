@@ -36,7 +36,7 @@
 2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments/ 
 3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ เช่น Available, Unavailable เป็นต้น
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
-![](https://scontent.fbkk5-7.fna.fbcdn.net/v/t1.15752-9/86757080_2559751234279628_3586599344893067264_n.png?_nc_cat=107&_nc_ohc=TugODVWt5m4AX9JWy0T&_nc_ht=scontent.fbkk5-7.fna&oh=d46286f5e5922e4524c1bdf1da88dee3&oe=5EC1225E)
+![](https://scontent.fbkk5-8.fna.fbcdn.net/v/t1.15752-9/86784954_503285443900595_224508540541206528_n.png?_nc_cat=106&_nc_ohc=vjdzxnH8YNAAX9Yg3MH&_nc_ht=scontent.fbkk5-8.fna&oh=dbf7f7b76aad7ffd3678886876d0a23a&oe=5ECB6AA8)
 
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
