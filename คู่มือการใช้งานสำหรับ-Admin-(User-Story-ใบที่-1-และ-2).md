@@ -41,3 +41,6 @@
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
 ![](https://scontent.fbkk5-6.fna.fbcdn.net/v/t1.15752-9/87039371_2679182255513504_1951601751681400832_n.png?_nc_cat=101&_nc_ohc=sSCpprDdZSEAX-OUhnk&_nc_ht=scontent.fbkk5-6.fna&oh=e607086d133fe714bb089b96f0277b35&oe=5EBE5691)
+
+
+
