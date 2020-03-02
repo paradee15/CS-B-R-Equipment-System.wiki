@@ -2,14 +2,16 @@
 ## As an admin, I want to maintain the list of equipments and tools in the department. So that, I can keep the information up-to-date.
 คู่มือผู้ใช้สำหรับ Admin
 1. ทำการเชื่อมต่ออินเตอร์เน็ตของมหาวิทยาลัยขอนแก่น (กรณีที่จะเข้าใช้งานจากภายนอกมหาวิทยาลัย จะต้องทำการเชื่อมต่อ VPN ของมหาวิทยาลัยก่อน)
-2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments/home.php
-3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Change, Delete เป็นต้น ![EquipmentsList](https://user-images.githubusercontent.com/56042624/75672139-ac210280-5cb2-11ea-803d-42b4e6c9d0ee.png)
+2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/admin-home.php
+3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Change, Delete เป็นต้น 
+![EquipmentsList(New)_2](https://user-images.githubusercontent.com/56042624/75702236-b01b4780-5ce7-11ea-8fa0-84b21ab69594.png)
 
 3.1 การเพิ่มรายการอุปกรณ์
-ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd](https://user-images.githubusercontent.com/56042624/75672565-952ee000-5cb3-11ea-9e46-fb5765aca1f1.png)
+ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd(New)](https://user-images.githubusercontent.com/56042624/75702411-07211c80-5ce8-11ea-9327-5a56e4465b72.png)
+
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มอุปกรณ์ ให้ทำการกรอกข้อมูลรายละเอียดต่าง ๆ ให้ครบ แล้วกดปุ่ม Add
-![AddNew](https://user-images.githubusercontent.com/56042624/75669816-4763a900-5cae-11ea-82e6-cf5bce249b66.png)
+![AddNew_2](https://user-images.githubusercontent.com/56042624/75703382-f2458880-5ce9-11ea-8ff3-20d3e0b1b0cb.png)
 
 อุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
 
@@ -33,12 +35,13 @@
 2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments/ 
 3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ เช่น Available, Unavailable เป็นต้น
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
-![](https://scontent.fbkk5-8.fna.fbcdn.net/v/t1.15752-9/86784954_503285443900595_224508540541206528_n.png?_nc_cat=106&_nc_ohc=vjdzxnH8YNAAX9Yg3MH&_nc_ht=scontent.fbkk5-8.fna&oh=dbf7f7b76aad7ffd3678886876d0a23a&oe=5ECB6AA8)
+![EquipmentsListChange](https://user-images.githubusercontent.com/56042624/75705586-405c8b00-5cee-11ea-801f-a64482fdd950.png)
 
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
 ![](https://scontent.fbkk5-6.fna.fbcdn.net/v/t1.15752-9/87039371_2679182255513504_1951601751681400832_n.png?_nc_cat=101&_nc_ohc=sSCpprDdZSEAX-OUhnk&_nc_ht=scontent.fbkk5-6.fna&oh=e607086d133fe714bb089b96f0277b35&oe=5EBE5691)
 
+เมื่อกดปุ่ม Change สถานะก็จะเปลี่ยน
 
 # Data Dictionary
 ![](https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.15752-9/84397511_125818532145623_3962083270153207808_n.png?_nc_cat=103&_nc_ohc=MnTEZnVJmWoAX9m-YXs&_nc_ht=scontent.fbkk5-4.fna&oh=54cfa90e47d159b69447f86bd0e15784&oe=5EBE38C8)
