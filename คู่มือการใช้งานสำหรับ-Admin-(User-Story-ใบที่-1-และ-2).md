@@ -6,12 +6,10 @@
 3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Change, Delete เป็นต้น ![EquipmentsList](https://user-images.githubusercontent.com/56042624/75672139-ac210280-5cb2-11ea-803d-42b4e6c9d0ee.png)
 
 3.1 การเพิ่มรายการอุปกรณ์
-ให้กดปุ่ม + Add New Equipment![](https://scontent.fbkk5-1.fna.fbcdn.net/v/t1.15752-9/86696097_203378437382008_2943917004408487936_n.png?_nc_cat=109&_nc_ohc=hsIEemC3Gl8AX8xpTGK&_nc_ht=scontent.fbkk5-1.fna&oh=e702b420b599ae3f2305ee3f99a80200&oe=5EC6C8B9)
-
+ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd](https://user-images.githubusercontent.com/56042624/75672565-952ee000-5cb3-11ea-9e46-fb5765aca1f1.png)
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มอุปกรณ์ ให้ทำการกรอกข้อมูลรายละเอียดต่าง ๆ ให้ครบ แล้วกดปุ่ม Add
-![](https://scontent.fbkk5-8.fna.fbcdn.net/v/t1.15752-9/86669104_122951382473090_7903050221926481920_n.png?_nc_cat=106&_nc_ohc=87pEA00IGDAAX9eoRCz&_nc_ht=scontent.fbkk5-8.fna&oh=0f3b0bad9a577a1cf5d43e15ea1b654a&oe=5EF8FAE4)
-
+![AddNew](https://user-images.githubusercontent.com/56042624/75669816-4763a900-5cae-11ea-82e6-cf5bce249b66.png)
 
 อุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
 
