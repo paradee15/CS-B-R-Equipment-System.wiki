@@ -16,14 +16,44 @@
 อุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
 
 
-3.2 การ Lock อุปกรณ์
-ให้ทำการกดปุ่ม Lock หรือ Unlock เพื่อเปลี่ยนแปลงสถานะการล็อค
-![](https://scontent.fbkk5-7.fna.fbcdn.net/v/t1.15752-9/86467228_1522464621254888_911018398056448_n.png?_nc_cat=107&_nc_ohc=dNs854Z64F4AX8K_lqF&_nc_ht=scontent.fbkk5-7.fna&oh=79650729b504c7a79d973990e3c60f58&oe=5EFCF451)
+3.2 การเพิ่มประเภทอุปกรณ์
+ให้กดปุ่ม + Add New Equipment Type
+![AddNewEquipmentType](https://user-images.githubusercontent.com/56042624/75708487-7a7c5b80-5cf3-11ea-9f6f-b31a1c20e21e.png)
+
+ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทให้เรียบร้อย แล้วกดปุ่ม Add
+![AddNewEquipmentType1](https://user-images.githubusercontent.com/56042624/75708666-d646e480-5cf3-11ea-8ee1-7104490ed1f0.png)
+
+![AddNewEquipmentType2](https://user-images.githubusercontent.com/56042624/75708759-07bfb000-5cf4-11ea-92c0-d2b0f4d676e6.png)
+
+ประเภทอุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
+
+3.3 การแก้ไขประเภทอุปกรณ์
+ให้กดปุ่ม + Edit Equipment Type
+![EditEquipmentType](https://user-images.githubusercontent.com/56042624/75709947-40608900-5cf6-11ea-88fe-db0af13cda81.png)
+
+ระบบจะพามายังหน้าสำหรับแสดงรายละเอียดของประเภทอุปกรณ์ ได้แก่ รหัสประเภทอุปกรณ์ ชื่อประเภทอุปกรณ์ และการจัดการอุปกรณ์(ปุ่ม Edit, ปุ่ม Delete)
+
+![EditEquipmentType2](https://user-images.githubusercontent.com/56042624/75712102-01343700-5cfa-11ea-8ea4-066bccbf4f88.png)
+
+ 3.3.1 การแก้ไขประเภทอุปกรณ์ เมื่อกดปุ่ม Edit
+
+![EditEquipmentTypeEdit](https://user-images.githubusercontent.com/56042624/75710323-f3c97d80-5cf6-11ea-9590-708bd6fe4de2.png)
+
+ระบบจะพาไปยังหน้าสำหรับแก้ไขประเภทอุปกรณ์ ให้ทำแก้ไขข้อมูลให้เรียบร้อย แล้วกดปุ่ม Edit
+![EditEquipmentTypeEdit2](https://user-images.githubusercontent.com/56042624/75710616-781c0080-5cf7-11ea-910d-18e570363e08.png)
+
+ประเภทอุปกรณ์จะถูกแก้ไขเข้ามาในฐานข้อมูล
+
+ 3.3.2 การลบประเภทอุปกรณ์ เมื่อกดปุ่ม Delete
+
+![EditEquipmentTypeDelete](https://user-images.githubusercontent.com/56042624/75710963-22942380-5cf8-11ea-863f-affe6ac67747.png)
+
+ระบบจะทำการลบข้อมูลอุปกรณ์ออกจากฐานข้อมูล
 
 
-3.3 การลบรายการอุปกรณ์
+3.4 การลบรายการอุปกรณ์
 ให้ทำการกดปุ่ม Delete เพื่อลบอุปกรณ์ที่ต้องการจะลบ
-![](https://scontent.fbkk5-7.fna.fbcdn.net/v/t1.15752-9/86757080_2559751234279628_3586599344893067264_n.png?_nc_cat=107&_nc_ohc=TugODVWt5m4AX9JWy0T&_nc_ht=scontent.fbkk5-7.fna&oh=d46286f5e5922e4524c1bdf1da88dee3&oe=5EC1225E)
+![EquipmentsListDelete](https://user-images.githubusercontent.com/56042624/75709199-caa7ed80-5cf4-11ea-84ed-f8b559aabab6.png)
 
 
 ระบบจะทำการลบข้อมูลอุปกรณ์ออกจากฐานข้อมูล
