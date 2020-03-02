@@ -3,8 +3,7 @@
 คู่มือผู้ใช้สำหรับ Admin
 1. ทำการเชื่อมต่ออินเตอร์เน็ตของมหาวิทยาลัยขอนแก่น (กรณีที่จะเข้าใช้งานจากภายนอกมหาวิทยาลัย จะต้องทำการเชื่อมต่อ VPN ของมหาวิทยาลัยก่อน)
 2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments/home.php
-3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Lock, Delete เป็นต้น (Lock คือการล็อคอุปกรณ์ไว้ไม่ให้ใครสามารถยืมได้ ในกรณีที่สาขาต้องใช้)![](https://scontent.fbkk5-6.fna.fbcdn.net/v/t1.15752-9/86738767_189993225540657_8654551833802440704_n.png?_nc_cat=101&_nc_ohc=dzdEnmvLn90AX-3jKbk&_nc_ht=scontent.fbkk5-6.fna&oh=67a2ebebf45a845ff4530f1ff7d4c232&oe=5ECD0A81)
-
+3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Change, Delete เป็นต้น ![EquipmentsList](https://user-images.githubusercontent.com/56042624/75672139-ac210280-5cb2-11ea-803d-42b4e6c9d0ee.png)
 
 3.1 การเพิ่มรายการอุปกรณ์
 ให้กดปุ่ม + Add New Equipment![](https://scontent.fbkk5-1.fna.fbcdn.net/v/t1.15752-9/86696097_203378437382008_2943917004408487936_n.png?_nc_cat=109&_nc_ohc=hsIEemC3Gl8AX8xpTGK&_nc_ht=scontent.fbkk5-1.fna&oh=e702b420b599ae3f2305ee3f99a80200&oe=5EC6C8B9)
