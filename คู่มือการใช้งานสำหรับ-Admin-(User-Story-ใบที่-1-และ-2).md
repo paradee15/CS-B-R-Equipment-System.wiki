@@ -62,14 +62,17 @@
 ## As an admin, I want to change the status of each equipment/tool. So that, I can keep track on my to do list.
 คู่มือผู้ใช้สำหรับ Admin
 1. ทำการเชื่อมต่อ VPN ของมหาวิทยาลัยขอนแก่น
-2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments/ 
-3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ เช่น Available, Unavailable เป็นต้น
+2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/admin-home.php
+3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked 
+
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
 ![EquipmentsListChange](https://user-images.githubusercontent.com/56042624/75705586-405c8b00-5cee-11ea-801f-a64482fdd950.png)
 
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
-![](https://scontent.fbkk5-6.fna.fbcdn.net/v/t1.15752-9/87039371_2679182255513504_1951601751681400832_n.png?_nc_cat=101&_nc_ohc=sSCpprDdZSEAX-OUhnk&_nc_ht=scontent.fbkk5-6.fna&oh=e607086d133fe714bb089b96f0277b35&oe=5EBE5691)
+![StatusChange2](https://user-images.githubusercontent.com/56042624/75750593-25723100-5d57-11ea-8119-a20f0dac4693.png)
+
+![StatusChangeChange](https://user-images.githubusercontent.com/56042624/75750656-45095980-5d57-11ea-8cba-bf23975b433c.png)
 
 เมื่อกดปุ่ม Change สถานะก็จะเปลี่ยน
 
