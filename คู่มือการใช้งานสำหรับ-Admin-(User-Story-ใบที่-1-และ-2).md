@@ -21,6 +21,7 @@
 ![EquipmentsListAddType](https://user-images.githubusercontent.com/56042624/75773860-4cddf380-5d81-11ea-84f1-3e42d9fc348c.png)
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทอุปกรณ์ให้เรียบร้อย แล้วกดปุ่ม Add
+
 ![AddNewEquipmentType3](https://user-images.githubusercontent.com/56042624/75772503-a85ab200-5d7e-11ea-8817-25bcb82c425a.png)
 
 ประเภทอุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
