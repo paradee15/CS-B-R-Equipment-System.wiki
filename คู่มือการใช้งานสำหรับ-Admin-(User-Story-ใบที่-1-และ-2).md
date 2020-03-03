@@ -77,9 +77,9 @@
 
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
-![StatusChange2](https://user-images.githubusercontent.com/56042624/75750593-25723100-5d57-11ea-8119-a20f0dac4693.png)
+![StatusChange3](https://user-images.githubusercontent.com/56042624/75774820-56685b00-5d83-11ea-9422-504ad316b703.png)
 
-![StatusChangeChange](https://user-images.githubusercontent.com/56042624/75750656-45095980-5d57-11ea-8cba-bf23975b433c.png)
+![StatusChangeChange2](https://user-images.githubusercontent.com/56042624/75774824-59634b80-5d83-11ea-9d9f-70e3506ce8b7.png)
 
 เมื่อกดปุ่ม Change สถานะก็จะเปลี่ยน
 
