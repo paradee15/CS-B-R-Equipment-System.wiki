@@ -72,7 +72,7 @@
 คู่มือผู้ใช้สำหรับ Admin
 1. ทำการเชื่อมต่อ VPN ของมหาวิทยาลัยขอนแก่น
 2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/admin-home.php
-3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked 
+3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked (Locked คือการล็อคอุปกรณ์ไว้ไม่ให้ใครสามารถยืมได้ ในกรณีที่สาขาต้องใช้)
 
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
 ![EquipmentsListChange](https://user-images.githubusercontent.com/56042624/75705586-405c8b00-5cee-11ea-801f-a64482fdd950.png)
