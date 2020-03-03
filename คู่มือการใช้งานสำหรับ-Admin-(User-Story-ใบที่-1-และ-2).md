@@ -51,7 +51,7 @@
 
 
 3.4 การแก้ไขรายละเอียดอุปกรณ์
-ให้กดปุ่ม Edit ![EquipmentsListEdit](https://user-images.githubusercontent.com/56042624/75752665-c5ca5480-5d5b-11ea-8406-16a405783f94.png)
+ให้กดปุ่ม Edit ![EquipmentsListEdit_2](https://user-images.githubusercontent.com/56042624/75774316-5156dc00-5d82-11ea-82f7-a697c219b994.png)
 
 ระบบจะพาไปยังหน้าสำหรับแก้ไขรายละเอียดอุปกรณ์ ให้ทำแก้ไขรายละเอียดข้อมูลให้เรียบร้อย แล้วกดปุ่ม Edit
 ![EditEquipment](https://user-images.githubusercontent.com/56042624/75752570-8ac82100-5d5b-11ea-81e0-66f9d9fb7b40.png)
@@ -60,7 +60,7 @@
 
 3.5 การลบรายการอุปกรณ์
 ให้ทำการกดปุ่ม Delete เพื่อลบอุปกรณ์ที่ต้องการจะลบ
-![EquipmentsListDelete](https://user-images.githubusercontent.com/56042624/75709199-caa7ed80-5cf4-11ea-84ed-f8b559aabab6.png)
+![EquipmentsListDelete_2](https://user-images.githubusercontent.com/56042624/75774320-5451cc80-5d82-11ea-98c1-4a011cbc9feb.png)
 
 
 ระบบจะทำการลบข้อมูลอุปกรณ์ออกจากฐานข้อมูล
@@ -73,7 +73,7 @@
 3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked (Locked คือการล็อคอุปกรณ์ไว้ไม่ให้ใครสามารถยืมได้ ในกรณีที่สาขาต้องใช้)
 
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
-![EquipmentsListChange](https://user-images.githubusercontent.com/56042624/75705586-405c8b00-5cee-11ea-801f-a64482fdd950.png)
+![EquipmentsListChange_2](https://user-images.githubusercontent.com/56042624/75774332-59168080-5d82-11ea-830f-329b8d9b588b.png)
 
 
 ระบบจะพามายังหน้าสำหรับเปลี่ยนสถานะ ให้ทำการเลือกสถานะที่ต้องการเปลี่ยนแปลง แล้วกดปุ่ม Change
