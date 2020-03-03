@@ -11,7 +11,7 @@
 
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มอุปกรณ์ ให้ทำการกรอกข้อมูลรายละเอียดต่าง ๆ ให้ครบ แล้วกดปุ่ม Add
-![AddNew_2](https://user-images.githubusercontent.com/56042624/75703382-f2458880-5ce9-11ea-8ff3-20d3e0b1b0cb.png)
+![AddNewEquipment](https://user-images.githubusercontent.com/56042624/75786794-650d3d00-5d98-11ea-8088-cf3cf3465435.png)
 
 อุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
 
@@ -54,7 +54,7 @@
 ให้กดปุ่ม Edit ![EquipmentsListEdit_2](https://user-images.githubusercontent.com/56042624/75774316-5156dc00-5d82-11ea-82f7-a697c219b994.png)
 
 ระบบจะพาไปยังหน้าสำหรับแก้ไขรายละเอียดอุปกรณ์ ให้ทำแก้ไขรายละเอียดข้อมูลให้เรียบร้อย แล้วกดปุ่ม Edit
-![EditEquipment](https://user-images.githubusercontent.com/56042624/75752570-8ac82100-5d5b-11ea-81e0-66f9d9fb7b40.png)
+![EditEquipment2](https://user-images.githubusercontent.com/56042624/75787518-6b4fe900-5d99-11ea-828e-9ed9e75d99f9.png)
 
 ระบบจะทำการแก้ไขรายละเอียดข้อมูลอุปกรณ์ในฐานข้อมูล
 
