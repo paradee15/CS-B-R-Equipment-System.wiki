@@ -4,10 +4,10 @@
 1. ทำการเชื่อมต่ออินเตอร์เน็ตของมหาวิทยาลัยขอนแก่น (กรณีที่จะเข้าใช้งานจากภายนอกมหาวิทยาลัย จะต้องทำการเชื่อมต่อ VPN ของมหาวิทยาลัยก่อน)
 2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/admin-home.php
 3. สามารถดูรายละเอียดรายการอุปกรณ์ เพิ่ม และจัดการอุปกรณ์ต่าง ๆ เช่น Edit, Delete เป็นต้น 
-![EquipmentsList(New)_2](https://user-images.githubusercontent.com/56042624/75702236-b01b4780-5ce7-11ea-8fa0-84b21ab69594.png)
+![EquipmentsList(New)_3](https://user-images.githubusercontent.com/56042624/75772813-3c2c7e00-5d7f-11ea-9c13-9be481ddd9d3.png)
 
 3.1 การเพิ่มรายการอุปกรณ์
-ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd(New)](https://user-images.githubusercontent.com/56042624/75702411-07211c80-5ce8-11ea-9327-5a56e4465b72.png)
+ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd(New)_2](https://user-images.githubusercontent.com/56042624/75773217-076cf680-5d80-11ea-86a4-747f7978dcd5.png)
 
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มอุปกรณ์ ให้ทำการกรอกข้อมูลรายละเอียดต่าง ๆ ให้ครบ แล้วกดปุ่ม Add
@@ -27,7 +27,7 @@
 
 3.3 การแก้ไขประเภทอุปกรณ์
 ให้กดปุ่ม + Edit Equipment Type
-![EditEquipmentType](https://user-images.githubusercontent.com/56042624/75709947-40608900-5cf6-11ea-88fe-db0af13cda81.png)
+![EquipmentsListEditType](https://user-images.githubusercontent.com/56042624/75773553-b9a4be00-5d80-11ea-8174-143fe490cbb0.png)
 
 ระบบจะพามายังหน้าสำหรับแสดงรายละเอียดของประเภทอุปกรณ์ ได้แก่ รหัสประเภทอุปกรณ์ ชื่อประเภทอุปกรณ์ และการจัดการอุปกรณ์(ปุ่ม Edit, ปุ่ม Delete)
 
