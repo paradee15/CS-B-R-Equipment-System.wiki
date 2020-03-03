@@ -20,10 +20,8 @@
 ให้กดปุ่ม + Add New Equipment Type
 ![AddNewEquipmentType](https://user-images.githubusercontent.com/56042624/75708487-7a7c5b80-5cf3-11ea-9f6f-b31a1c20e21e.png)
 
-ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทให้เรียบร้อย แล้วกดปุ่ม Add
-![AddNewEquipmentType1](https://user-images.githubusercontent.com/56042624/75708666-d646e480-5cf3-11ea-8ee1-7104490ed1f0.png)
-
-![AddNewEquipmentType2](https://user-images.githubusercontent.com/56042624/75708759-07bfb000-5cf4-11ea-92c0-d2b0f4d676e6.png)
+ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทอุปกรณ์ให้เรียบร้อย แล้วกดปุ่ม Add
+![AddNewEquipmentType3](https://user-images.githubusercontent.com/56042624/75772503-a85ab200-5d7e-11ea-8817-25bcb82c425a.png)
 
 ประเภทอุปกรณ์จะถูกเพิ่มเข้ามาในฐานข้อมูล
 
