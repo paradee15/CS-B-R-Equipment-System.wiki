@@ -18,7 +18,7 @@
 
 3.2 การเพิ่มประเภทอุปกรณ์
 ให้กดปุ่ม + Add New Equipment Type
-![AddNewEquipmentType](https://user-images.githubusercontent.com/56042624/75708487-7a7c5b80-5cf3-11ea-9f6f-b31a1c20e21e.png)
+![EquipmentsListAddType](https://user-images.githubusercontent.com/56042624/75773860-4cddf380-5d81-11ea-84f1-3e42d9fc348c.png)
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทอุปกรณ์ให้เรียบร้อย แล้วกดปุ่ม Add
 ![AddNewEquipmentType3](https://user-images.githubusercontent.com/56042624/75772503-a85ab200-5d7e-11ea-8817-25bcb82c425a.png)
