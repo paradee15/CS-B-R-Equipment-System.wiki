@@ -85,4 +85,4 @@
 เมื่อกดปุ่ม Change สถานะก็จะเปลี่ยน
 
 # Data Dictionary
-![](https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.15752-9/84397511_125818532145623_3962083270153207808_n.png?_nc_cat=103&_nc_ohc=MnTEZnVJmWoAX9m-YXs&_nc_ht=scontent.fbkk5-4.fna&oh=54cfa90e47d159b69447f86bd0e15784&oe=5EBE38C8)
+![Table](https://user-images.githubusercontent.com/56042624/75796162-d43d5e00-5da5-11ea-944a-02179ad9f439.png)
