@@ -85,4 +85,9 @@
 เมื่อกดปุ่ม Change สถานะก็จะเปลี่ยน
 
 # Data Dictionary
-![Table](https://user-images.githubusercontent.com/56042624/75796162-d43d5e00-5da5-11ea-944a-02179ad9f439.png)
+
+![equipmentdata](https://user-images.githubusercontent.com/56042624/76871103-3796b800-689d-11ea-9b00-51019a5bd958.png)
+
+![2](https://user-images.githubusercontent.com/56042624/76871949-521d6100-689e-11ea-9b2f-da1d423bdf96.png)
+
+![3](https://user-images.githubusercontent.com/56042624/76871959-56e21500-689e-11ea-8da7-b346f556ee22.png)
