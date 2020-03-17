@@ -10,7 +10,7 @@
 ![EquipmentsList_3](https://user-images.githubusercontent.com/56042624/76874637-0b316a80-68a2-11ea-9b4d-ea0b83e9f601.png)
 
 3.1 การเพิ่มรายการอุปกรณ์
-ให้กดปุ่ม + Add New Equipment ![EquipmentsListAdd(New)_2](https://user-images.githubusercontent.com/56042624/75773217-076cf680-5d80-11ea-86a4-747f7978dcd5.png)
+ให้กดปุ่ม + Add New Equipment ![AddNewEquipment](https://user-images.githubusercontent.com/56042624/76875459-2781d700-68a3-11ea-8f1a-e61628e08de7.png)
 
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มอุปกรณ์ ให้ทำการกรอกข้อมูลรายละเอียดต่าง ๆ ให้ครบ แล้วกดปุ่ม Add
@@ -21,7 +21,7 @@
 
 3.2 การเพิ่มประเภทอุปกรณ์
 ให้กดปุ่ม + Add New Equipment Type
-![EquipmentsListAddType](https://user-images.githubusercontent.com/56042624/75773860-4cddf380-5d81-11ea-84f1-3e42d9fc348c.png)
+![AddEditEquipmentType](https://user-images.githubusercontent.com/56042624/76876071-fb1a8a80-68a3-11ea-84ec-d5380ebb59ba.png)
 
 ระบบจะพามายังหน้าสำหรับการเพิ่มประเภทอุปกรณ์ ให้ทำการกรอกชื่อประเภทอุปกรณ์ให้เรียบร้อย แล้วกดปุ่ม Add
 
@@ -31,7 +31,7 @@
 
 3.3 การแก้ไขประเภทอุปกรณ์
 ให้กดปุ่ม + Edit Equipment Type
-![EquipmentsListEditType](https://user-images.githubusercontent.com/56042624/75773553-b9a4be00-5d80-11ea-8174-143fe490cbb0.png)
+![EditEquipmentType_2](https://user-images.githubusercontent.com/56042624/76875950-d1f9fa00-68a3-11ea-9109-f95ee56bd79a.png)
 
 ระบบจะพามายังหน้าสำหรับแสดงรายละเอียดของประเภทอุปกรณ์ ได้แก่ รหัสประเภทอุปกรณ์ ชื่อประเภทอุปกรณ์ และการจัดการอุปกรณ์(ปุ่ม Edit, ปุ่ม Delete)
 
