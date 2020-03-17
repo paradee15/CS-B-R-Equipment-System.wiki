@@ -76,8 +76,11 @@
 ## As an admin, I want to change the status of each equipment/tool. So that, I can keep track on my to do list.
 คู่มือผู้ใช้สำหรับ Admin
 1. ทำการเชื่อมต่อ VPN ของมหาวิทยาลัยขอนแก่น
-2. เข้าไปยังหน้าแสดงรายการอุปกรณ์ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/admin-home.php
-3. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked (Locked คือการล็อคอุปกรณ์ไว้ไม่ให้ใครสามารถยืมได้ ในกรณีที่สาขาต้องใช้)
+2. เข้าไปยังหน้า Login ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/index.php
+จะปรากฏหน้า Login ขึ้นมา
+![Login](https://user-images.githubusercontent.com/56042624/76878411-57cb7480-68a7-11ea-90c6-7421665a1437.png)
+3. ให้ทำการ Login โดยใส่ Username และ Password ดังนี้ Username: admin@kku.ac.th  และ Password: admin แล้วกดปุ่ม Login เพื่อเข้าสู่บทบาทของ Admin
+4. สามารถจัดการเปลี่ยนแปลง (Update) สถานะของอุปกรณ์ได้ ดังนี้ Available, Unavailable, Identifying, Fixing, Borrowed, Overdue, Locked (Locked คือการล็อคอุปกรณ์ไว้ไม่ให้ใครสามารถยืมได้ ในกรณีที่สาขาต้องใช้)
 
 ซึ่งสามารถเปลี่ยนแปลงสถานะของอุปกรณ์ได้ โดยการกดปุ่ม Change ที่อุปกรณ์ที่ต้องการจะเปลี่ยนสถานะ
 ![Chang](https://user-images.githubusercontent.com/56042624/76876325-5a789a80-68a4-11ea-8fdf-a84351d58c48.png)
