@@ -1,6 +1,6 @@
 # User Story ใบที่ 11
 ## As an academic staff, I want to check on the list of available items. So that I can decide on what to do next.
-คู่มือผู้ใช้สำหรับ Academic และ administrative staff
+คู่มือผู้ใช้สำหรับ Academic
 
 1. ทำการเชื่อมต่ออินเตอร์เน็ตของมหาวิทยาลัยขอนแก่น (กรณีที่จะเข้าใช้งานจากภายนอกมหาวิทยาลัย จะต้องทำการเชื่อมต่อ VPN ของมหาวิทยาลัยก่อน)
 2. เข้าไปยังหน้า Login ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/index.php
@@ -14,6 +14,7 @@
 
 # User Story ใบที่ 17
 ## As an administrative staff, I want to check on the list of available items. So that I can decide on what to do next.
+คู่มือผู้ใช้สำหรับ administrative staff
 
 1. ทำการเชื่อมต่ออินเตอร์เน็ตของมหาวิทยาลัยขอนแก่น (กรณีที่จะเข้าใช้งานจากภายนอกมหาวิทยาลัย จะต้องทำการเชื่อมต่อ VPN ของมหาวิทยาลัยก่อน)
 2. เข้าไปยังหน้า Login ที่ URL: http://10.199.66.227/SoftEn2020/Sec02/2nd%20Group/cs-equipments(refine)/index.php
